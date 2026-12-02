@@ -1,0 +1,107 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+ 
+}
+
+
+/*  font-size  */
+h1{
+  font-size: clamp(2rem 3vw 3rem)
+}
+h2{
+  font-size: clamp(1.5rem 2.5vw 2.25rem)
+}
+h3{
+  
+  font-size: clamp(1.25rem 2vw 1.75rem)
+}
+p{
+  font-size: clamp(1rem 1.1vw 1.125rem )
+}
+nav a{
+  font-size: clamp(1rem 1.1vw 1.125rem)
+}
+button {
+  font-size: clamp(1rem 1.1vw 1.125rem)
+}
+
+.en_content{
+  display: grid;
+  grid-template-columns: repeat(12, [col-start] 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  gap: 20px;
+  height: 100vh;
+  /*background-color: rgb(77, 115, 153);*/
+  
+}
+.box1{
+  outline: 1px solid gray;
+  background-color: white;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  min-height: 40vh;
+  padding: 10px;
+
+}
+
+.box2{
+  outline: 1px solid gray;
+  background-color: white;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  min-height: 40vh;
+  padding: 10px;
+}
+
+.remaining{
+  color: blue;
+  width: 100%;
+}
+
+.en_content > *{
+  grid-column: col-start / span 12;
+
+ 
+}
+
+input{
+  border: none;
+  width: 70%;
+  padding: 0.1em;
+  border-bottom: 1px solid gray;
+  
+}
+
+input:focus{
+  outline: none;
+  padding: 0.2em;
+}
+
+
+
+
+@media screen and (min-width: 768px){
+
+  .box1{
+    grid-column: col-start 3 / span 4;
+    grid-row: 3;
+    max-width: 600px;
+    
+  }
+  .box2{
+    grid-column: col-start 7 / span 4;
+    grid-row: 3;
+    max-width: 600px;
+    
+    
+  }
+}
